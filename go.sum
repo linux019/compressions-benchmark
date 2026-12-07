@@ -1,0 +1,6 @@
+github.com/4kills/go-libdeflate/v2 v2.2.2 h1:74xDDZGFnPNYGi0hinYIu6rnWBk6kTpuPgXzITxgiB8=
+github.com/4kills/go-libdeflate/v2 v2.2.2/go.mod h1:hyouZv4OAhHaaMpYuejstUN0xOg8mA+yy75WE3Ty6SM=
+github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXlrwSs=
+github.com/klauspost/compress v1.20.5/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
+github.com/vahid-sohrabloo/fastcompress v0.2.6 h1:wB9iUPs4ZsFKFTOVrl8QeX9csoGdjRCmnjSpWXa9oDY=
+github.com/vahid-sohrabloo/fastcompress v0.2.6/go.mod h1:/06UW0q2ynjAOWCZvreGbHZBICrFG1Ooou30do9Jpxw=
